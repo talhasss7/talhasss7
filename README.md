@@ -9,8 +9,8 @@
 ---
 
 ## 🛠️ Tech Stack
-- **Language:** Python  
-- **Tool:** VS Code  
+- **Language:** Python, Java  
+- **Tool:** VS Code. Intellij Idea  
 
 ---
 
